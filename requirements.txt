@@ -1,0 +1,2 @@
+Dependencies for this project are managed with uv.
+Use `uv sync` to install from `pyproject.toml`.
